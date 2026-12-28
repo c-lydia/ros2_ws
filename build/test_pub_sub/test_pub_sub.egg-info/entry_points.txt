@@ -1,3 +1,0 @@
-[console_scripts]
-publisher = test_pub_sub.publisher:main
-subscriber = test_pub_sub.subscriber:main
